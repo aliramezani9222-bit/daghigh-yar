@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b22">
+<title>دقیق‌یار | دستیار افزایش دقت</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#071b22;--bg2:#0b2830;--glass:rgba(255,255,255,.075);--line:rgba(210,245,245,.13);--txt:#eefafa;--muted:#a8c4c6;--mint:#83ead0;--cyan:#75dff2;--blue:#8eb8ff;--pink:#e6a8ff;--gold:#f3d28b;--red:#ff9b9b;--shadow:0 20px 70px rgba(0,0,0,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,rgba(46,156,151,.22),transparent 38%),radial-gradient(ellipse at 90% 16%,rgba(87,109,184,.19),transparent 34%),linear-gradient(145deg,#06171e,#0a252d 55%,#071a23);color:var(--txt);font-family:"Vazirmatn",Tahoma,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(rgba(255,255,255,.18) .7px,transparent .7px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 34px));margin:auto;position:relative;z-index:1}
+header{position:sticky;top:12px;z-index:20;margin:12px auto 28px}.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 16px;border:1px solid var(--line);border-radius:22px;background:rgba(9,30,38,.68);backdrop-filter:blur(22px);box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#07312e;background:linear-gradient(145deg,var(--mint),var(--cyan));box-shadow:0 7px 25px #67d9c344;font-size:22px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:.5px}
+.navlinks{display:flex;gap:5px;flex-wrap:wrap}.navlinks button,.ghost{border:1px solid transparent;background:transparent;color:var(--muted);padding:9px 12px;border-radius:13px;font-size:12px;transition:.2s}.navlinks button:hover,.navlinks button.active,.ghost:hover{color:var(--txt);background:rgba(255,255,255,.08);border-color:var(--line)}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #83ead044;background:#83ead012;color:var(--mint);padding:7px 11px;border-radius:30px;font-size:11px}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:20px;align-items:stretch;margin-bottom:20px}.panel,.card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));backdrop-filter:blur(22px);box-shadow:var(--shadow);border-radius:26px}
+.hero-main{padding:clamp(23px,4vw,42px);position:relative;overflow:hidden}.hero-main:after{content:"";position:absolute;width:270px;height:270px;border-radius:50%;background:#76e5d21c;filter:blur(12px);left:-90px;bottom:-150px}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:14px 0 8px;letter-spacing:-1.6px}.gradient{background:linear-gradient(90deg,var(--mint),var(--cyan),#c2b5ff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);line-height:2;font-size:14px;max-width:680px;margin:0 0 22px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:15px;padding:12px 18px;font-weight:700;font-size:13px;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{color:#052b2a;background:linear-gradient(110deg,var(--mint),var(--cyan));box-shadow:0 8px 25px #68dfca30}.secondary{color:var(--txt);background:#ffffff12;border:1px solid var(--line)}
+.hero-side{padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}.orb{width:125px;height:125px;margin:2px auto 0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#d4fff4,#73dfcb 28%,#338b91 62%,#143f52);box-shadow:0 0 0 12px #80e9d00c,0 0 60px #62d9c33c;color:#073431;font-size:45px}.side-stat{text-align:center}.side-stat strong{font-size:26px;display:block}.side-stat span{font-size:11px;color:var(--muted)}
+.section{margin:28px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}.section h2{font-size:20px;margin:0}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.stat{padding:17px}.stat .ico{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:#8be8d51a;font-size:18px;margin-bottom:12px}.stat strong{font-size:25px;display:block}.stat span{color:var(--muted);font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.feature{padding:19px;min-height:160px;transition:.25s;cursor:pointer}.feature:hover{transform:translateY(-4px);border-color:#83ead055;background:linear-gradient(145deg,#ffffff18,#ffffff07)}.feature .ico{font-size:25px;margin-bottom:12px}.feature h3{margin:0 0 5px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}
+.page{display:none;animation:fade .3s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.formpanel{padding:22px}.field{display:flex;flex-direction:column;gap:7px;margin:12px 0}.field label{font-size:12px;color:#c9e2e2}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#061a21aa;color:var(--txt);border-radius:13px;padding:12px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#83ead099;box-shadow:0 0 0 3px #83ead015}.field select option{background:#102d35}.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.question{padding:20px;margin:14px 0}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.qtext{font-size:17px;line-height:2;margin:15px 0}.choices{display:grid;gap:9px}.choice{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:13px;background:#ffffff08;cursor:pointer;font-size:13px}.choice:has(input:checked){border-color:#83ead0a0;background:#83ead018}.choice input{accent-color:#83ead0}
+.feedback{padding:14px;border-radius:14px;margin-top:12px;font-size:13px;line-height:1.9}.good{background:#6be0b51a;border:1px solid #6be0b555}.bad{background:#ff9b9b15;border:1px solid #ff9b9b55}.muted{color:var(--muted)}.hidden{display:none!important}
+.progress{height:9px;border-radius:20px;background:#ffffff12;overflow:hidden}.progress span{height:100%;display:block;background:linear-gradient(90deg,var(--mint),var(--cyan));border-radius:20px;width:0;transition:width .5s}
+.resultbox{padding:22px;text-align:center}.score{font-size:48px;font-weight:900;color:var(--mint)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500}
+footer{margin-top:42px}.notice{padding:13px 15px;border:1px solid #f3d28b44;background:#f3d28b0c;color:#ead8ae;border-radius:14px;font-size:11px;line-height:1.9;margin-top:16px}
+.toast{position:fixed;bottom:20px;left:20px;z-index:50;padding:12px 16px;background:#143a40;border:1px solid #83ead055;border-radius:13px;box-shadow:var(--shadow);font-size:12px;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:none}
+.smallbtn{border:1px solid var(--line);background:#ffffff0b;color:var(--txt);padding:8px 11px;border-radius:11px;font-size:11px}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-side{display:grid;grid-template-columns:100px 1fr;align-items:center}.orb{width:85px;height:85px;font-size:30px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.nav{align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;flex-wrap:nowrap}.navlinks button{white-space:nowrap}}
+@media(max-width:540px){.wrap{width:calc(100% - 22px)}header{top:6px;margin-top:6px}.nav{border-radius:18px;padding:10px}.hero-main{padding:22px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:21px}.grid{grid-template-columns:1fr}.row2{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.hero-side{padding:15px}.qtext{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><nav class="nav">
+  <div class="brand"><div class="logo">د</div><div>دقیق‌یار<small>سامانه افزایش دقت در یادگیری</small></div></div>
+  <div class="navlinks">
+    <button class="active" data-page="home">خانه</button><button data-page="test">آزمون دقت</button><button data-page="analysis">تحلیل خطا</button><button data-page="progress">پیشرفت من</button><button data-page="tools">ابزارها</button>
+  </div>
+</nav></header>
+
+<main>
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="panel hero-main">
+      <span class="pill">✦ همراه هوشمند یادگیری تو</span>
+      <h1>کمتر اشتباه کن؛<br><span class="gradient">هوشمندانه‌تر یاد بگیر.</span></h1>
+      <p class="lead">دقیق‌یار به تو کمک می‌کند پاسخ‌هایت را بررسی کنی، علت خطاهایت را بهتر بشناسی و با تمرین هدفمند، قدم‌به‌قدم دقیق‌تر شوی.</p>
+      <div class="actions"><button class="btn primary" onclick="showPage('test')">شروع آزمون دقت ←</button><button class="btn secondary" onclick="showPage('analysis')">مشاهده تحلیل من</button></div>
+    </div>
+    <div class="panel hero-side"><div class="orb">✧</div><div class="side-stat"><strong id="heroAccuracy">--</strong><span>درصد پاسخ صحیح در آزمون‌های ثبت‌شده</span></div></div>
+  </div>
+  <div class="section">
+    <div class="section-head"><div><h2>نمای کلی عملکرد</h2><p>آمار بر اساس فعالیت‌هایی که در این دستگاه ثبت کرده‌ای.</p></div><span class="pill">ذخیره خودکار</span></div>
+    <div class="stats">
+      <div class="card stat"><div class="ico">📝</div><strong id="statTests">۰</strong><span>آزمون انجام‌شده</span></div>
+      <div class="card stat"><div class="ico">🎯</div><strong id="statAccuracy">--</strong><span>میانگین پاسخ صحیح</span></div>
+      <div class="card stat"><div class="ico">🔎</div><strong id="statErrors">۰</strong><span>خطای ثبت‌شده</span></div>
+      <div class="card stat"><div class="ico">📈</div><strong id="statStreak">۰</strong><span>روز فعالیت ثبت‌شده</span></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-head"><div><h2>در دقیق‌یار چه کارهایی می‌توانی انجام دهی؟</h2><p>از یک آزمون کوتاه تا شناخت بهتر شیوه یادگیری خودت.</p></div></div>
+    <div class="grid">
+      <div class="card feature" onclick="showPage('test')"><div class="ico">🧠</div><h3>آزمون دقت</h3><p>به سؤال‌ها پاسخ بده و عملکردت را ثبت کن.</p></div>
+      <div class="card feature" onclick="showPage('analysis')"><div class="ico">🧩</div><h3>تحلیل خطا</h3><p>نوع اشتباهاتت را مرور کن و علت احتمالی را بررسی کن.</p></div>
+      <div class="card feature" onclick="showPage('progress')"><div class="ico">📊</div><h3>روند پیشرفت</h3><p>نتایج آزمون‌های قبلی را کنار هم ببین.</p></div>
+      <div class="card feature" onclick="showPage('tools')"><div class="ico">🛠️</div><h3>ابزارهای تمرین</h3><p>چک‌لیست بررسی پاسخ و تمرین‌های کوتاه.</p></div>
+      <div class="card feature" onclick="exportData()"><div class="ico">📦</div><h3>پشتیبان‌گیری</h3><p>اطلاعاتت را به‌صورت فایل ذخیره کن.</p></div>
+      <div class="card feature" onclick="showPage('about')"><div class="ico">🔬</div><h3>درباره روش کار</h3><p>با محدودیت‌ها و روش تحلیل دقیق‌یار آشنا شو.</p></div>
+    </div>
+  </div>
+  <div class="notice">یادآوری علمی: هر پاسخ نادرست الزاماً ناشی از بی‌دقتی نیست. ممکن است علت آن ناآشنایی با مفهوم، بدفهمی سؤال یا عوامل دیگری باشد. تحلیل‌های این نسخه آموزشی و مقدماتی‌اند.</div>
+</section>
+
+<section id="test" class="page">
+  <div class="section-head"><div><h2>آزمون دقت</h2><p>آرام بخوان، فکر کن و سپس پاسخ بده.</p></div><span class="pill">آزمون نمونه</span></div>
+  <div class="panel formpanel">
+    <div class="row2">
+      <div class="field"><label for="subject">درس</label><select id="subject"><option>ریاضی</option><option>علوم</option><option>فارسی</option><option>سایر درس‌ها</option></select></div>
+      <div class="field"><label for="grade">پایه تحصیلی</label><select id="grade"><option>هشتم</option><option>هفتم</option><option>نهم</option><option>سایر پایه‌ها</option></select></div>
+    </div>
+    <div class="field"><label for="testName">عنوان آزمون (اختیاری)</label><input id="testName" placeholder="مثلاً تمرین دقت شماره ۱"></div>
+    <p class="muted" style="font-size:12px">این نسخه شامل چند سؤال نمونه است. برای پژوهش نهایی، بانک سؤال باید متناسب با پایه و درس و با پاسخ‌نامه تأییدشده تکمیل شود.</p>
+  </div>
+  <div id="quizArea"></div>
+  <div class="actions"><button id="submitQuiz" class="btn primary" onclick="submitQuiz()">ثبت و تحلیل پاسخ‌ها</button><button class="btn secondary" onclick="resetQuiz()">شروع دوباره</button></div>
+  <div id="quizResult" class="panel resultbox hidden" style="margin-top:16px"></div>
+</section>
+
+<section id="analysis" class="page">
+  <div class="section-head"><div><h2>تحلیل خطاهای من</h2><p>این گزارش از پاسخ‌ها و خودارزیابی‌های ثبت‌شده ساخته می‌شود.</p></div><button class="smallbtn" onclick="clearData()">پاک‌کردن داده‌ها</button></div>
+  <div class="panel formpanel">
+    <div id="analysisSummary" class="muted">هنوز آزمونی ثبت نشده است. ابتدا یک آزمون انجام بده.</div>
+    <div style="margin-top:20px"><h3 style="font-size:14px">دسته‌بندی خطاهای ثبت‌شده</h3><div id="errorBreakdown"></div></div>
+  </div>
+  <div class="notice">دقیق‌یار در این نسخه از پاسخ‌ها و انتخاب‌های خود دانش‌آموز برای پیشنهاد یک دسته احتمالی استفاده می‌کند. این دسته‌بندی تشخیص قطعی علت اشتباه یا تشخیص پزشکی نیست.</div>
+</section>
+
+<section id="progress" class="page">
+  <div class="section-head"><div><h2>روند پیشرفت من</h2><p>پیشرفت را با عملکرد قبلی خودت مقایسه کن.</p></div><button class="smallbtn" onclick="exportData()">خروجی گرفتن از اطلاعات</button></div>
+  <div class="panel formpanel">
+    <div id="progressChart" style="display:flex;align-items:end;gap:10px;height:190px;padding:18px 4px 4px"></div>
+    <p id="progressCaption" class="muted" style="font-size:12px">پس از انجام آزمون، نمودار عملکردت اینجا نمایش داده می‌شود.</p>
+    <div style="overflow:auto;margin-top:18px"><table><thead><tr><th>تاریخ</th><th>درس</th><th>نتیجه</th><th>تعداد خطا</th></tr></thead><tbody id="historyRows"><tr><td colspan="4" class="muted">هنوز سابقه‌ای ثبت نشده است.</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section id="tools" class="page">
+  <div class="section-head"><div><h2>ابزارهای افزایش دقت</h2><p>چند عادت کوچک برای بررسی بهتر پاسخ‌ها.</p></div></div>
+  <div class="grid">
+    <div class="card feature"><div class="ico">👀</div><h3>خواندن دوباره سؤال</h3><p>پس از خواندن سؤال، خواسته اصلی آن را با زبان خودت بیان کن.</p></div>
+    <div class="card feature"><div class="ico">✍️</div><h3>بررسی مراحل</h3><p>در سؤال‌های چندمرحله‌ای، هر مرحله را جداگانه بررسی کن.</p></div>
+    <div class="card feature"><div class="ico">⏱️</div><h3>مدیریت زمان</h3><p>برای بازبینی پاسخ‌ها زمانی کوتاه در نظر بگیر.</p></div>
+  </div>
+  <div class="panel formpanel" style="margin-top:14px">
+    <h3 style="margin-top:0;font-size:16px">چک‌لیست پیش از تحویل پاسخ</h3>
+    <div id="checklist" class="choices">
+      <label class="choice"><input type="checkbox"> صورت سؤال را کامل خوانده‌ام.</label>
+      <label class="choice"><input type="checkbox"> خواسته سؤال را درست تشخیص داده‌ام.</label>
+      <label class="choice"><input type="checkbox"> مراحل و محاسبات را دوباره بررسی کرده‌ام.</label>
+      <label class="choice"><input type="checkbox"> پاسخ نهایی را با سؤال تطبیق داده‌ام.</label>
+      <label class="choice"><input type="checkbox"> شماره سؤال و واحدها را کنترل کرده‌ام.</label>
+    </div>
+    <button class="btn secondary" style="margin-top:13px" onclick="resetChecklist()">تازه‌سازی چک‌لیست</button>
+  </div>
+</section>
+
+<section id="about" class="page">
+  <div class="panel formpanel">
+    <span class="pill">درباره پروژه</span><h2>دقیق‌یار چگونه کار می‌کند؟</h2>
+    <p class="muted" style="line-height:2">دقیق‌یار یک نمونه اولیه آموزشی برای ثبت عملکرد، مرور پاسخ‌های نادرست و کمک به شناخت بهتر خطاهای یادگیری است. هدف آن کاهش خطاهای قابل پیشگیری از راه بازخورد و تمرین هدفمند است.</p>
+    <h3 style="font-size:14px">محدودیت نسخه فعلی</h3>
+    <ul class="muted" style="line-height:2;font-size:13px">
+      <li>تحلیل خطا بر اساس قواعد ساده و پاسخ خودارزیابی است، نه یک مدل هوش مصنوعی آموزش‌دیده.</li>
+      <li>سؤال‌های موجود نمونه‌اند و برای استفاده پژوهشی باید اعتبارسنجی شوند.</li>
+      <li>ذخیره‌سازی محلی فعال است؛ همگام‌سازی آنلاین پس از اتصال سرور و تنظیم نشانی API قابل فعال‌سازی خواهد بود.</li>
+      <li>این ابزار برای آموزش است و اختلال یادگیری یا وضعیت پزشکی را تشخیص نمی‌دهد.</li>
+    </ul>
+    <h3 style="font-size:14px">پژوهشگران</h3><p class="muted">علی رمضانی و پرهام ارشدی</p>
+  </div>
+</section>
+</main>
+
+<footer>
+<!-- امضای سازنده در این قسمت قرار گرفته است. -->
+<style>
+#ali-r-footer, #ali-r-footer * { box-sizing: border-box; }
+#ali-r-footer {
+  --alir-cyan:#55e7ff; --alir-blue:#438bff; --alir-violet:#b16aff;
+  direction:rtl; width:min(100% - 28px, 1080px); margin:36px auto 20px;
+  color:#f5f8ff; font-family:Tahoma,Arial,sans-serif; isolation:isolate;
+}
+#ali-r-footer .alir-shell {
+  position:relative; display:grid; grid-template-columns:92px minmax(0,1fr) auto;
+  align-items:center; gap:18px; padding:17px 20px;
+  overflow:hidden; border:1px solid rgba(143,199,255,.28); border-radius:24px;
+  background:linear-gradient(125deg,rgba(13,25,48,.91),rgba(12,20,42,.78) 55%,rgba(32,20,65,.86));
+  -webkit-backdrop-filter:blur(18px) saturate(145%); backdrop-filter:blur(18px) saturate(145%);
+  box-shadow:0 12px 42px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.11);
+}
+#ali-r-footer .alir-shell:before { content:""; position:absolute; inset:-1px; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse at 5% 8%,rgba(45,194,255,.18),transparent 34%),radial-gradient(ellipse at 95% 100%,rgba(159,84,255,.19),transparent 38%); }
+#ali-r-footer .alir-photo-wrap { position:relative; width:88px; height:88px; padding:3px; border-radius:23px;
+  background:linear-gradient(145deg,var(--alir-cyan),var(--alir-blue) 52%,var(--alir-violet));
+  box-shadow:0 0 18px rgba(65,196,255,.25),0 0 28px rgba(169,91,255,.14); }
+#ali-r-footer .alir-photo-wrap:after { content:""; position:absolute; inset:-5px; border:1px solid rgba(105,214,255,.25); border-radius:27px; pointer-events:none; }
+#ali-r-footer .alir-photo { display:block; width:100%; height:100%; object-fit:cover; object-position:center 27%; border-radius:20px; }
+#ali-r-footer .alir-copy { min-width:0; }
+#ali-r-footer .alir-title { margin:0 0 7px; font-size:clamp(14px,2.2vw,19px); line-height:1.65; font-weight:800; letter-spacing:-.25px; }
+#ali-r-footer .alir-title span { color:var(--alir-cyan); }
+#ali-r-footer .alir-tagline { margin:0; color:rgba(229,238,255,.72); font-size:12px; line-height:1.9; }
+#ali-r-footer .alir-sign { display:inline-block; margin-top:7px; color:#a9baff; font-size:12px; letter-spacing:1.1px; font-weight:700; }
+#ali-r-footer .alir-link { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:43px;
+  padding:0 16px; white-space:nowrap; text-decoration:none; color:#fff; font-size:12px; font-weight:700;
+  border-radius:15px; border:1px solid rgba(104,210,255,.52);
+  background:linear-gradient(115deg,rgba(34,157,255,.22),rgba(135,72,255,.25));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 18px rgba(65,153,255,.11);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease;
+}
+#ali-r-footer .alir-link svg { width:15px; height:15px; flex:none; }
+#ali-r-footer .alir-link:hover { transform:translateY(-3px); border-color:rgba(121,229,255,.9);
+  background:linear-gradient(115deg,rgba(34,157,255,.34),rgba(135,72,255,.38));
+  box-shadow:0 8px 25px rgba(44,154,255,.2),0 0 20px rgba(164,91,255,.16); }
+#ali-r-footer .alir-link:focus-visible { outline:2px solid var(--alir-cyan); outline-offset:4px; }
+#ali-r-footer .alir-bottom { display:flex; justify-content:center; align-items:center; gap:8px; margin-top:10px;
+  color:rgba(218,229,249,.52); font-size:10px; letter-spacing:.45px; }
+#ali-r-footer .alir-bottom b { color:#aebeff; font-weight:700; }
+@media (max-width:640px) {
+  #ali-r-footer { width:calc(100% - 20px); margin:24px auto 14px; }
+  #ali-r-footer .alir-shell { grid-template-columns:62px minmax(0,1fr); gap:12px; padding:14px; border-radius:20px; }
+  #ali-r-footer .alir-photo-wrap { width:60px; height:68px; border-radius:17px; }
+  #ali-r-footer .alir-photo { border-radius:14px; }
+  #ali-r-footer .alir-photo-wrap:after { border-radius:21px; }
+  #ali-r-footer .alir-title { font-size:14px; margin-bottom:4px; }
+  #ali-r-footer .alir-tagline { font-size:11px; }
+  #ali-r-footer .alir-sign { font-size:11px; margin-top:4px; }
+  #ali-r-footer .alir-link { grid-column:1 / -1; width:100%; min-height:40px; border-radius:13px; }
+  #ali-r-footer .alir-bottom { font-size:9px; }
+}
+@media (prefers-reduced-motion: reduce) { #ali-r-footer .alir-link { transition:none; } }
+</style>
+<footer id="ali-r-footer" aria-label="امضای سازنده سایت">
+  <div class="alir-shell">
+    <div class="alir-photo-wrap"><img class="alir-photo" src="data:image/webp;base64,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" alt="پرتره علی رمضانی" width="360" height="480" loading="lazy" decoding="async"></div>
+    <div class="alir-copy">
+      <p class="alir-title">طراحی و توسعه با <span>علی رمضانی</span></p>
+      <p class="alir-tagline">ساخته‌شده با خلاقیت، فناوری و دقت</p>
+      <span class="alir-sign">ali.R</span>
+    </div>
+    <a class="alir-link" href="https://aliramezani9222-bit.github.io/About-me/" target="_blank" rel="noopener noreferrer">
+      وب‌سایت معرفی من
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+    </a>
+  </div>
+  <div class="alir-bottom"><span>Made with</span><span aria-hidden="true">♥</span><b>by ali.R</b></div>
+</footer>
+</footer>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+const questions=[
+ {s:"ریاضی",q:"حاصل عبارت ۱۸ ÷ ۳ + ۲ کدام است؟",o:["۲","۸","۱۲","۳"],a:1,why:"ابتدا تقسیم انجام می‌شود: ۱۸ ÷ ۳ = ۶ و سپس ۶ + ۲ = ۸.",type:"لغزش در ترتیب عملیات"},
+ {s:"علوم",q:"کدام گزینه برای جداکردن براده آهن از ماسه مناسب‌تر است؟",o:["صاف‌کردن","آهن‌ربا","تبخیر","تقطیر"],a:1,why:"آهن‌ربا براده آهن را جذب می‌کند و ماسه باقی می‌ماند.",type:"ضعف در تشخیص روش"},
+ {s:"فارسی",q:"در جمله «دانش‌آموزان با دقت پاسخ دادند»، قید چگونه واژه‌ای است؟",o:["دانش‌آموزان","با دقت","پاسخ","دادند"],a:1,why:"«با دقت» چگونگی انجام فعل را نشان می‌دهد.",type:"نیاز به مرور مفهوم"},
+ {s:"ریاضی",q:"اگر محیط مربعی ۲۸ سانتی‌متر باشد، طول هر ضلع چند سانتی‌متر است؟",o:["۶","۷","۸","۱۴"],a:1,why:"محیط مربع برابر ۴ برابر ضلع است؛ ۲۸ ÷ ۴ = ۷.",type:"لغزش در محاسبه"},
+ {s:"علوم",q:"تبدیل آب مایع به بخار آب چه نام دارد؟",o:["انجماد","میعان","تبخیر","ذوب"],a:2,why:"تبدیل مایع به گاز تبخیر نام دارد.",type:"نیاز به مرور مفهوم"}
+];
+let answers={},lastResult=null;
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='analysis')renderAnalysis();if(id==='progress')renderProgress();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function renderQuiz(){const area=document.getElementById('quizArea');area.innerHTML=questions.map((q,i)=>`<div class="panel question"><div class="qmeta"><span>سؤال ${fa(i+1)} از ${fa(questions.length)}</span><span>${q.s}</span></div><div class="qtext">${q.q}</div><div class="choices">${q.o.map((v,j)=>`<label class="choice"><input type="radio" name="q${i}" value="${j}" ${answers[i]===j?'checked':''}> ${v}</label>`).join('')}</div><div id="feedback${i}" class="hidden"></div></div>`).join('');area.querySelectorAll('input[type=radio]').forEach(inp=>inp.addEventListener('change',e=>answers[Number(e.target.name.slice(1))]=Number(e.target.value)))}
+function submitQuiz(){let score=0,errors=[];const subject=document.getElementById('subject').value;questions.forEach((q,i)=>{const chosen=answers[i];if(chosen===q.a)score++;else errors.push({question:q.q,type:chosen===undefined?'بدون پاسخ':q.type,chosen:chosen===undefined?'بدون پاسخ':q.o[chosen],correct:q.o[q.a]})});const pct=Math.round(score/questions.length*100);const record={date:new Date().toISOString(),subject,score,total:questions.length,pct,errors};const data=getData();data.tests.push(record);saveData(data);lastResult=record;const box=document.getElementById('quizResult');box.classList.remove('hidden');box.innerHTML=`<div class="score">${fa(pct)}٪</div><h3>نتیجه آزمون تو</h3><p class="muted">${fa(score)} پاسخ صحیح از ${fa(questions.length)} سؤال</p><div class="progress"><span style="width:${pct}%"></span></div><p style="line-height:2;font-size:13px;margin-top:17px">${errors.length?`برای ${fa(errors.length)} سؤال نیاز به بازبینی داری. پاسخ‌ها و توضیح هر سؤال را مرور کن.`:'آفرین! به همه سؤال‌ها پاسخ صحیح دادی. برای اطمینان، بازبینی را هم انجام بده.'}</p><button class="btn secondary" onclick="showPage('analysis')">رفتن به تحلیل خطا</button>`;questions.forEach((q,i)=>{const el=document.getElementById('feedback'+i);el.className='feedback '+(answers[i]===q.a?'good':'bad');el.textContent=(answers[i]===q.a?'پاسخ درست. ':'پاسخ درست: '+q.o[q.a]+' . ')+q.why;});document.getElementById('submitQuiz').disabled=true;updateDashboard();toast('نتیجه آزمون ذخیره شد.')}
+function resetQuiz(){answers={};document.getElementById('quizResult').classList.add('hidden');document.getElementById('submitQuiz').disabled=false;renderQuiz()}
+function getData(){try{return JSON.parse(localStorage.getItem('daghighyar_data')||'{"tests":[]}')}catch(e){return {tests:[]}}}
+function saveData(d){localStorage.setItem('daghighyar_data',JSON.stringify(d))}
+function updateDashboard(){const d=getData(),tests=d.tests,total=tests.reduce((a,t)=>a+t.total,0),correct=tests.reduce((a,t)=>a+t.score,0),errors=tests.reduce((a,t)=>a+t.errors.length,0),pct=total?Math.round(correct/total*100):null;document.getElementById('statTests').textContent=fa(tests.length);document.getElementById('statAccuracy').textContent=pct===null?'--':fa(pct)+'٪';document.getElementById('statErrors').textContent=fa(errors);document.getElementById('statStreak').textContent=fa(new Set(tests.map(t=>t.date.slice(0,10))).size);document.getElementById('heroAccuracy').textContent=pct===null?'--':fa(pct)+'٪'}
+function renderAnalysis(){const tests=getData().tests,el=document.getElementById('analysisSummary'),breakdown=document.getElementById('errorBreakdown');if(!tests.length){el.textContent='هنوز آزمونی ثبت نشده است. ابتدا یک آزمون انجام بده.';breakdown.innerHTML='';return}const errs=tests.flatMap(t=>t.errors),counts={};errs.forEach(e=>counts[e.type]=(counts[e.type]||0)+1);el.innerHTML=`<strong style="color:var(--mint)">${fa(tests.length)} آزمون</strong> ثبت کرده‌ای و در مجموع <strong>${fa(errs.length)} مورد</strong> نیازمند بازبینی داشته‌ای. این موارد به‌تنهایی علت قطعی خطا را مشخص نمی‌کنند.`;breakdown.innerHTML=Object.keys(counts).length?Object.entries(counts).map(([k,v])=>`<div style="margin:14px 0"><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span>${k}</span><b>${fa(v)}</b></div><div class="progress"><span style="width:${Math.min(100,v/Math.max(1,errs.length)*100)}%"></span></div></div>`).join(''):'<p class="muted">خطایی ثبت نشده است.</p>'}
+function renderProgress(){const tests=getData().tests,chart=document.getElementById('progressChart'),rows=document.getElementById('historyRows');if(!tests.length){chart.innerHTML='';rows.innerHTML='<tr><td colspan="4" class="muted">هنوز سابقه‌ای ثبت نشده است.</td></tr>';return}chart.innerHTML=tests.slice(-8).map((t,i)=>`<div title="${fa(t.pct)}٪" style="flex:1;min-width:18px;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:6px"><div style="font-size:10px;color:var(--muted)">${fa(t.pct)}٪</div><div style="width:min(34px,100%);height:${Math.max(4,t.pct)}%;border-radius:8px 8px 3px 3px;background:linear-gradient(0deg,#398f94,var(--mint));box-shadow:0 0 18px #83ead022"></div><small style="font-size:9px;color:var(--muted)">${fa(i+1)}</small></div>`).join('');document.getElementById('progressCaption').textContent=`${fa(tests.length)} آزمون ثبت شده است. نمودار، درصد پاسخ‌های صحیح هر آزمون را نشان می‌دهد.`;rows.innerHTML=[...tests].reverse().map(t=>`<tr><td>${new Date(t.date).toLocaleDateString('fa-IR')}</td><td>${t.subject}</td><td>${fa(t.pct)}٪</td><td>${fa(t.errors.length)}</td></tr>`).join('')}
+function exportData(){const blob=new Blob([JSON.stringify(getData(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='daghighyar-backup.json';a.click();URL.revokeObjectURL(url);toast('فایل پشتیبان آماده شد.')}
+function clearData(){if(confirm('همه آزمون‌ها و گزارش‌های ذخیره‌شده در این مرورگر پاک شوند؟')){localStorage.removeItem('daghighyar_data');updateDashboard();renderAnalysis();renderProgress();toast('اطلاعات این مرورگر پاک شد.')}}
+function resetChecklist(){document.querySelectorAll('#checklist input').forEach(x=>x.checked=false);toast('چک‌لیست تازه شد.')}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400)}
+renderQuiz();updateDashboard();
+</script>
+</body>
+</html>
